@@ -1,22 +1,22 @@
-# Welcome to your Lovable project
+# Welcome to your Ordermind Core Project
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/41662983-828f-452f-b290-a00f3080a711
+<!-- Lovable URL removed -->
 
 ## How can I edit this code?
 
 There are several ways of editing your application.
 
-**Use Lovable**
+<!-- Lovable usage section removed -->
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/41662983-828f-452f-b290-a00f3080a711) and start prompting.
+<!-- Lovable project link removed -->
 
-Changes made via Lovable will be committed automatically to this repo.
+<!-- Lovable commit info removed -->
 
 **Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you want to work locally using your own IDE, you can clone this repo and push changes.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -62,12 +62,12 @@ This project is built with:
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/41662983-828f-452f-b290-a00f3080a711) and click on Share -> Publish.
+<!-- Lovable publish info removed -->
 
-## Can I connect a custom domain to my Lovable project?
+<!-- Lovable custom domain section removed -->
 
 Yes, you can!
 
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+<!-- Lovable custom domain link removed -->
